@@ -1,46 +1,21 @@
-// ARTHEMATIC OPERATERS
-// +,-,* ,/,**,%, ++ ,--
+// ARITHMETIC OPERATORS  (+, -, *, /, **, %, ++, --)
+// All repeated calculate-and-log patterns now use shared utils.
 
+// --- Demonstrate all operators on a single pair ---
+demonstrateAll(2, 4);
 
-// let x=2;
-// let y=4;
-// let z=x+y;
-// let w=x-y;
-// let v=x*y;
-// let d=x/y;
-// let e=x%y;
-// let a=x**y;
-// console.log(z);
-// console.log(w);
-// console.log(v);
-// console.log(d);
-// console.log(e);
-// console.log(a);
+// --- Individual operations ---
+calcAndLog(3, 8, "/");
 
+// --- Expression with multiple additions ---
+logResult("4 + 2 + 5", calculate(calculate(4, 2, "+"), 5, "+"));
 
+// --- String concatenation (JS coercion, not arithmetic) ---
+logResult('"2" + 2 + 5', "2" + 2 + 5);
 
-// let x=3;
-// let y=8;
-// let z=x/y;
-// console.log(z);
+// --- Exponentiation ---
+calcAndLog(12, 3, "**");
 
-
-// let x= 4 +2 +5;
-// console.log(x);
-
-
-
-// let x= "2"+2 +5;
-// console.log(x);
-
-// let z= 12**3;
-// console.log(z);
-
-// let z= 36 % 5;
-// console.log(z);
-
-// let x=30
-// let y=89;
-// let z= y%x;
-// console.log(z);
-
+// --- Modulus examples ---
+calcAndLog(36, 5, "%");
+calcAndLog(89, 30, "%");
